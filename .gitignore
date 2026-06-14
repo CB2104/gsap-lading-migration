@@ -40,3 +40,5 @@ next-env.d.ts
 
 #docs
 PROJECT_NOTES.local.md
+.vercel
+.env*.local
